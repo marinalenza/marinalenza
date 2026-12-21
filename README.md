@@ -1,4 +1,16 @@
-## Hi there 👋
+## Hi, I'm Marina! 👋
+
+I am an embedded systems engineer building communication platforms in C and C++.
+
+This is my personal profile, where I share my projects mixing AI, robotics, and wearable technology.
+
+🔭 I’m currently working on ...
+- Butterfly Robot
+
+🌱 I’m currently learning ...
+- Zephyr OS
+- Tiny ML
+- Soft Robotics
 
 <!--
 **marinalenza/marinalenza** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
