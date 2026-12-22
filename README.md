@@ -1,6 +1,6 @@
 ## Hi, I'm Marina! 👋
 
-I am an embedded systems engineer building communication platforms in C and C++.
+I am an embedded systems engineer building platforms in C and C++.
 
 This is my personal profile, where I share my projects mixing AI, robotics, and wearable technology.
 
