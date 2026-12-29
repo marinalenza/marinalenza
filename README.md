@@ -1,13 +1,13 @@
 ## Hi, I'm Marina! 👋
 
-I am an embedded systems engineer building platforms in C and C++.
+I am an electrical engineer working in embedded systems.
 
 This is my personal profile, where I share my projects mixing AI, robotics, and wearable technology.
 
-🔭 I’m currently working on ...
+🔭 I’m currently working on 
 - [Butterfly Robot](https://github.com/marinalenza/ButterflyRobot)
 
-🌱 I’m currently learning ...
+🌱 I’m currently learning 
 - Zephyr OS
 - Tiny ML
 - Soft Robotics
